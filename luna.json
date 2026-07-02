@@ -32813,6 +32813,14 @@
                     {
                         "name": "ShowEndCardDelay",
                         "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartMusicAfterUserGesture",
+                        "excluded": false
                     }
                 ]
             },

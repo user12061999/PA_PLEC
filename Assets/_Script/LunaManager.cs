@@ -20,6 +20,8 @@ public class LunaManager : MonoBehaviour
     public Light[] lights;
     public bool isCretiveEnd;
     public bool isCretivePause;
+    private bool _isMusicReady;
+    private bool _hasStartedMusic;
     private void Awake()
     {
         ins = this;
@@ -46,11 +48,38 @@ public class LunaManager : MonoBehaviour
         {
             lights[i].intensity = lightInsensity;
             lights[i].color = lightColor;
-        }
-       musicSource.clip = musicClip;
-       musicSource.volume = musicVolume;
-       musicSource.Play();
+       }
+       _isMusicReady = musicSource != null && musicClip != null;
+       if (_isMusicReady)
+       {
+           musicSource.clip = musicClip;
+           musicSource.volume = musicVolume;
+       }
         Invoke(nameof(ShowEndCard),timeEndCreative);
+    }
+
+    private void Update()
+    {
+        if (_hasStartedMusic || !_isMusicReady)
+        {
+            return;
+        }
+
+        if (Input.GetMouseButtonDown(0) || Input.touchCount > 0)
+        {
+            StartMusicAfterUserGesture();
+        }
+    }
+
+    private void StartMusicAfterUserGesture()
+    {
+        if (_hasStartedMusic || !_isMusicReady)
+        {
+            return;
+        }
+
+        musicSource.Play();
+        _hasStartedMusic = true;
     }
 
     public void CheckClickShowEndCard(float time=0)
@@ -72,6 +101,11 @@ public class LunaManager : MonoBehaviour
     {
         Debug.Log("Load game");
         Time.timeScale = 1;
+
+        if (!_hasStartedMusic)
+        {
+            StartMusicAfterUserGesture();
+        }
     }
     public void ShowEndCard()
     {
