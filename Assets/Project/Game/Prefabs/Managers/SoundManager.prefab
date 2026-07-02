@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1592676182770052439
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 154527688957494192}
+  - component: {fileID: 904297762479584149}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &154527688957494192
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592676182770052439}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &904297762479584149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592676182770052439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41ee13066ba794e80b76d8549c780c3e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  soundEffects:
+  - name: Button
+    audioClip: {fileID: 8300000, guid: 0949467a004b2624aac39e7fe527ecbe, type: 3}
+  - name: CancelButton
+    audioClip: {fileID: 8300000, guid: bdcf26555fd93b842a7ebd11fe0c3838, type: 3}
+  - name: NavigationButton
+    audioClip: {fileID: 8300000, guid: 90b9c65338a78124e868cf28e7a5183a, type: 3}
+  - name: UnlockSkin
+    audioClip: {fileID: 8300000, guid: 989c8fe91e0be0c4ba5f097a32ff6695, type: 3}
+  - name: NotifySkin
+    audioClip: {fileID: 8300000, guid: d84461de99723d945b2fb271769134c0, type: 3}
+  - name: Start
+    audioClip: {fileID: 8300000, guid: 6abd7016e7e0b4a04b97bb19200e737f, type: 3}
+  - name: Success
+    audioClip: {fileID: 8300000, guid: 8d438134164c64063bf09be608f6258b, type: 3}
+  - name: Fail
+    audioClip: {fileID: 8300000, guid: 3917207ecf2111d4da6200e728951c0c, type: 3}
+  - name: Count
+    audioClip: {fileID: 8300000, guid: 6561f410ac315854c9bc65322dcd50fb, type: 3}
+  - name: CountEnd
+    audioClip: {fileID: 8300000, guid: 1732a7d1808507f438f82bd8d1327a62, type: 3}
+  - name: Popup
+    audioClip: {fileID: 8300000, guid: 4d8d1fa1ebb84734aa66a5ccbf385c09, type: 3}
+  - name: ExchangeReward
+    audioClip: {fileID: 8300000, guid: af5ce05aaa5ec004aa399a0201013a42, type: 3}
+  - name: Coin
+    audioClip: {fileID: 8300000, guid: de5329a33d198cb41985dff18de1f1c8, type: 3}
+  - name: CoinUse
+    audioClip: {fileID: 8300000, guid: 00258ce7d1698d54dbce9066b5bdf007, type: 3}
+  - name: Dead
+    audioClip: {fileID: 8300000, guid: 73f34590ca4a9b6409f7d3d29781d2ad, type: 3}
+  - name: Bullet_0
+    audioClip: {fileID: 8300000, guid: c922c34f559ead440a273a13a924cfc7, type: 3}
+  - name: Bullet_1
+    audioClip: {fileID: 8300000, guid: d6dbb92a655eeb549a408aa59fed63f4, type: 3}
+  - name: MultiBullet_0
+    audioClip: {fileID: 8300000, guid: 38d95e38f52f6a54b888d9fd555fa1e3, type: 3}
+  - name: Laser_0
+    audioClip: {fileID: 8300000, guid: b45b19776b2e15e48947a75b76ccca86, type: 3}
+  - name: Flame_0
+    audioClip: {fileID: 8300000, guid: 561b6a4e69f38a745939dfa7fd2befab, type: 3}
+  - name: Magic_0
+    audioClip: {fileID: 8300000, guid: 101106cd810615041bb13f121e59a2d7, type: 3}
+  - name: Door
+    audioClip: {fileID: 8300000, guid: 584459c4ddf84434ebc7b4ecdc541292, type: 3}
+  - name: BarredDoor
+    audioClip: {fileID: 8300000, guid: 540f4a392ce864d35866b2e4c862edac, type: 3}
+  - name: Shop
+    audioClip: {fileID: 8300000, guid: 7d8ccd6d3b797ab4ca3a6b2bb18de198, type: 3}
+  - name: ShopButtons
+    audioClip: {fileID: 8300000, guid: 8ef658e2b6bdd3f4d89c8888bb56a5f4, type: 3}
+  - name: Key
+    audioClip: {fileID: 8300000, guid: 81121255fc3134ef88c572867a4a15a6, type: 3}
+  - name: Goal
+    audioClip: {fileID: 8300000, guid: b60007b77b0f34b0a81f216e955ab9c0, type: 3}
+  - name: WaitingIndicator
+    audioClip: {fileID: 8300000, guid: c105db530fa58406282c93173f964e19, type: 3}
+  - name: ResourceCollect
+    audioClip: {fileID: 8300000, guid: bdd0165779c7a4a40ae65d6cb10b54dc, type: 3}
+  - name: ResourceUse
+    audioClip: {fileID: 8300000, guid: bdd0165779c7a4a40ae65d6cb10b54dc, type: 3}
+  - name: Item
+    audioClip: {fileID: 8300000, guid: 1bf45b1cf9244be4398cbfb66191d4dc, type: 3}
+  - name: ItemJingle
+    audioClip: {fileID: 8300000, guid: d3b1955fe800bdc49aaedc4e49417e9e, type: 3}
+  - name: Star
+    audioClip: {fileID: 8300000, guid: b510561cb8f8a974bb0496b96f280bef, type: 3}
+  - name: Cannon_0
+    audioClip: {fileID: 8300000, guid: 31d4354cef3a92a4481b8c1464e22afd, type: 3}
+  - name: AxeHit
+    audioClip: {fileID: 8300000, guid: c4e1b3128851040cb9cf56bc89c29149, type: 3}
+  - name: AxeBreak
+    audioClip: {fileID: 8300000, guid: 96e95ec9ac5a341359fe60104314eba6, type: 3}
+  - name: Chest
+    audioClip: {fileID: 8300000, guid: 771d6e12bed8e41228190a1ca30d6619, type: 3}
+  - name: Reward
+    audioClip: {fileID: 8300000, guid: 1ca694584a93841d99bb44abcc87b79f, type: 3}
+  - name: GemReward
+    audioClip: {fileID: 8300000, guid: 9aff7272d08476545b0964fc9c5c5ad3, type: 3}
+  - name: MedalReward
+    audioClip: {fileID: 8300000, guid: db9fd9f1e3c259e408fdddbc3f7fa9f3, type: 3}
+  - name: Extinguisher
+    audioClip: {fileID: 8300000, guid: 28e48c5087e6c475180b6dff0f533b70, type: 3}
+  - name: FireStopped
+    audioClip: {fileID: 8300000, guid: f2b701eee6d324a38a279c380c22bcd2, type: 3}
+  - name: Wrench
+    audioClip: {fileID: 8300000, guid: 31871b3c63e6c49809f4189b565ab3e5, type: 3}
+  - name: THandle
+    audioClip: {fileID: 8300000, guid: eaa59ef2d491a423d80657e55bcf08cb, type: 3}
+  - name: WarningLight
+    audioClip: {fileID: 8300000, guid: c98b158019389436c958872acea0848d, type: 3}
+  - name: Gate
+    audioClip: {fileID: 8300000, guid: d824f7f93256a4bf086117283bdb37a9, type: 3}
+  - name: WaterSplash
+    audioClip: {fileID: 8300000, guid: 183c7d1ac9f3745788238eccd4512f25, type: 3}
+  - name: Fence
+    audioClip: {fileID: 8300000, guid: dfe1cd53311cc4c09bb4d8300dfaec2d, type: 3}
+  - name: Lever
+    audioClip: {fileID: 8300000, guid: d1847ab06d2874b9085c02a1263cadb5, type: 3}
+  - name: Elevator
+    audioClip: {fileID: 8300000, guid: 6a640474afc9e4f5fa5c0423b05a7962, type: 3}
+  - name: PipeConveyor
+    audioClip: {fileID: 8300000, guid: 2ef251af499334e1993733300e9fca46, type: 3}
+  - name: PipeGenerate
+    audioClip: {fileID: 8300000, guid: 17479e3edc12840f0af627edb3029e34, type: 3}
+  - name: PipeSet
+    audioClip: {fileID: 8300000, guid: 2e67a89129a5b40bc828c4175ce92598, type: 3}
+  - name: WaterPump
+    audioClip: {fileID: 8300000, guid: 7a90ac5da1bfe479083817fe87093abd, type: 3}
+  - name: WaterDraw
+    audioClip: {fileID: 8300000, guid: ab9a8ee771b3e4aa1b0a2dc7a881e6b2, type: 3}
+  - name: Crowbar
+    audioClip: {fileID: 8300000, guid: 0b27fd82e1b49425b8329c6b978678cb, type: 3}
+  - name: Manhole
+    audioClip: {fileID: 8300000, guid: 39626728c7cb14f84855d70e5087bd43, type: 3}
+  - name: Crowbar2
+    audioClip: {fileID: 8300000, guid: b2b7e4afc65d54d20ab657f81b638743, type: 3}
+  - name: WoodPut
+    audioClip: {fileID: 8300000, guid: cbbe0b58f37ec4792bc5f9e5455820c7, type: 3}
+  - name: WoodNailed
+    audioClip: {fileID: 8300000, guid: 06d78add784f9488c86392ef3bb12773, type: 3}
+  - name: Sail
+    audioClip: {fileID: 8300000, guid: 332fc3db0f1c048ffa606f81de6175d4, type: 3}
+  - name: WaterIn
+    audioClip: {fileID: 8300000, guid: 20af8b936413b494e8b65deecab65cc4, type: 3}
+  - name: WaterOut
+    audioClip: {fileID: 8300000, guid: 8fef5b2410c39426f8d41231ce6b7937, type: 3}
+  - name: WaterTire
+    audioClip: {fileID: 8300000, guid: c8fa8b61439724cb9953a6e1704c6352, type: 3}
+  - name: Barricade
+    audioClip: {fileID: 8300000, guid: 966d464c26dff4354ae8b825ffc6deb6, type: 3}
+  - name: Skull
+    audioClip: {fileID: 8300000, guid: ea2a3473b6e0b4d369acea24c36b1ded, type: 3}
+  - name: Stake
+    audioClip: {fileID: 8300000, guid: 84b8c199d9888444f9d4e128398d3b02, type: 3}
+  - name: WallBreak_1
+    audioClip: {fileID: 8300000, guid: 9569daccbf144453db8796a456871a4e, type: 3}
+  - name: WallBreak_2
+    audioClip: {fileID: 8300000, guid: a3f612f5d02794c9997f63d24c946a40, type: 3}
+  - name: Lava
+    audioClip: {fileID: 8300000, guid: 5a2eb6dde5804466085e920b2154529c, type: 3}
+  - name: Footsteps
+    audioClip: {fileID: 8300000, guid: 33f68bdb7a8f74122847f933693824e0, type: 3}
+  - name: BuffStart
+    audioClip: {fileID: 8300000, guid: 1532e0b9433f1407b8b8cdb62c181c11, type: 3}
+  - name: BuffEnd
+    audioClip: {fileID: 8300000, guid: f7198679915ec429ea27680b4aeceac3, type: 3}
+  - name: MomentaryReward
+    audioClip: {fileID: 8300000, guid: b1e600d5214904110924f7872a779913, type: 3}
+  - name: MomentaryRewardSpawn
+    audioClip: {fileID: 8300000, guid: 9aff7272d08476545b0964fc9c5c5ad3, type: 3}
+  - name: QuestStart
+    audioClip: {fileID: 8300000, guid: 3097506c20d2841b69cddc3037476be0, type: 3}

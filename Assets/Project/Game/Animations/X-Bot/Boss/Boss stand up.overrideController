@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Boss stand up
+  m_Controller: {fileID: 9100000, guid: 05aca421239bd45edb27064a7a9ade0b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 42a592ec9748d4203aa22e9bcaa596ca, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 7e65406ba0f92479f8efb3e1b27797ec, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 99c444f8dec7241939408528dd33455a, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: b3812d4da84ab47e0bd228e37c8d73cc, type: 3}

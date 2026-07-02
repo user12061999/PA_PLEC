@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Door_Right
+  m_Controller: {fileID: 9100000, guid: 9793e59139ee2426d80cfca90c49a217, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: a945d1febda744c1a9751b3b20d092ea, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f668b2ff2a7fd4637ba50daaaf7747f2, type: 2}

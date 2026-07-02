@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Crocodile
+  m_Controller: {fileID: 9100000, guid: 05aca421239bd45edb27064a7a9ade0b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 707e69a9af9a148d5bf8cdfc8e59ede8, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: 7787571a9e856bc4abdd49555d40a95c, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 4aceb2d3046db4d03a9b7c99cd46dcfe, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: 926e5bb05e03eb546b2e3cc08004f930, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 1ecbaca9815724d7482ce9fa0c641147, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: 1e1c8fc44748f83459b6de5055da0bc9, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 99c444f8dec7241939408528dd33455a, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: 3679474b9756f6a42932515f435117ba, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 7e65406ba0f92479f8efb3e1b27797ec, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: 42f217b5109a8124eb3019949ee997cc, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: d2db44b6aec9a474aac558df421befc8, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: a37712f82e7914148af253b308f811f6, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 42a592ec9748d4203aa22e9bcaa596ca, type: 3}
+    m_OverrideClip: {fileID: 1827226128182048838, guid: b8e9f874a63a39c408ed8d2558abe7a8, type: 3}

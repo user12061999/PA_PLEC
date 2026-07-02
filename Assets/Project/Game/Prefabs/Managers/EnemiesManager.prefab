@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &823357422256718446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8831309097108731883}
+  - component: {fileID: 27505452882657792}
+  - component: {fileID: 5665201703653181688}
+  m_Layer: 0
+  m_Name: EnemiesManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8831309097108731883
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823357422256718446}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &27505452882657792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823357422256718446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8a4a6c737384d8d931a7562aecb026, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _Databases:
+  - {fileID: 11400000, guid: afc0a5f6aea694082a1a5de6867a0185, type: 2}
+  - {fileID: 11400000, guid: 1e1e5d47015154bc89ad8bdb4c0fdc80, type: 2}
+  - {fileID: 11400000, guid: 38feb9dbe8c814fc0a86e8b551908cd4, type: 2}
+  - {fileID: 11400000, guid: 3c3047a1575f84adeb474683cf507745, type: 2}
+  - {fileID: 11400000, guid: 09fe488e96ae14205912d875688e2eef, type: 2}
+  - {fileID: 11400000, guid: aa557682b71bb49899246d9fdad6b051, type: 2}
+  - {fileID: 11400000, guid: ca97ef1f23c52476789d73bd57c7cfe2, type: 2}
+  - {fileID: 11400000, guid: 10aa7094d1b444626ba8aba2e15e8d7e, type: 2}
+  - {fileID: 11400000, guid: 19b7f0d4442e14a6ea540b39c7cfd9f8, type: 2}
+  - {fileID: 11400000, guid: ff95415127a80446abcd86187da597df, type: 2}
+  - {fileID: 11400000, guid: 2bff2be7dcc08449baa33d6e5663bdf9, type: 2}
+  - {fileID: 11400000, guid: 1f4b7d032f0164032833dce126fa9e02, type: 2}
+  - {fileID: 11400000, guid: e770f458f3821433cb99ecb32f15d433, type: 2}
+  - {fileID: 11400000, guid: ac5d39904677f4533abbef9976c1b605, type: 2}
+  _BossDatabase: {fileID: 11400000, guid: ec07faacaa97f411d932d6dee5a50e89, type: 2}
+  _List: []
+--- !u!114 &5665201703653181688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823357422256718446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26f77369c4cb2466998ba90f96755354, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _HealthDatabase: {fileID: 11400000, guid: 5ceb0bea50493422ca426e4bbb9fd26d, type: 2}
+  _AttackDatabase: {fileID: 11400000, guid: 821ebabd7594d4487acdb7cede1f8d69, type: 2}

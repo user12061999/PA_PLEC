@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4197237877661567437
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9134753055318895819}
+  - component: {fileID: 4269888495034344964}
+  m_Layer: 0
+  m_Name: Boss Enemy Spawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9134753055318895819
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4197237877661567437}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 250336609480744458}
+  - {fileID: 1235088450239647024}
+  m_Father: {fileID: 1571867746400653831}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!114 &4269888495034344964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4197237877661567437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43cea65e8521d45c090430af1c89876e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  IsBoss: 1
+  EnemyID: 8
+  _feeCurrencyType: 1
+  _grade: 0
+  Index: 0
+  PointID: 0
+  AmountPerWave: 1
+  IsDisposable: 1
+  _PlayerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  _ClonePoint: {fileID: 250336609480744458}
+  _SpawnPoint: {fileID: 1235088450239647024}
+  _NeedToReplaceAnimatorController: 0
+  _RuntimeAnimatorController: {fileID: 0}
+  _Counter: 0
+  _IsAvailable: 1
+  _IsActive: 0
+  _IsPaused: 0
+  _IsSpawning: 1
+  _List: []
+  _SpawnIntervalTime: 15
+  _WaveIntervalTime: 60
+  _requiredItemUsage: {fileID: 0}
+  _NeedActivateManually: 0
+  _questIcon: {fileID: 21300000, guid: d30b202d7de8f41fdad421455756d86c, type: 3}
+  _questDescription: DEFEAT THE CREATURE
+--- !u!1 &4439047664109851675
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1235088450239647024}
+  m_Layer: 0
+  m_Name: Spawn Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1235088450239647024
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4439047664109851675}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 1.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9134753055318895819}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8262021708964288860
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1571867746400653831}
+  - component: {fileID: 4857997248659742239}
+  m_Layer: 0
+  m_Name: Crowbar 2 Usage For Tire
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1571867746400653831
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8262021708964288860}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7992297112100988543}
+  - {fileID: 9134753055318895819}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4857997248659742239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8262021708964288860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d95bbe440dc3434682551c544fd10e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _currencyType: 110
+  _amount: 1
+  _purchaseArea: {fileID: 0}
+  _locatedZone: {fileID: 0}
+  _isPurchased: 0
+  _isMultipleUsable: 0
+  _maxUsageCount: 0
+  _usageCount: 0
+  _CurrencySpawnableComponents: []
+  _collectableCurrencies: 
+  _RequiredObjectComponent: {fileID: 0}
+  _questIcon: {fileID: 21300000, guid: 6e5ac934dad9b4e52a41ca0a2f21a5e5, type: 3}
+  _questDescription: SINK THE MONSTER
+  _SubQuestComponent: {fileID: 9134753055318895819}
+  _WaterDrift: {fileID: 6068656319257830302}
+  _BossSpawner: {fileID: 4269888495034344964}
+--- !u!1 &8535499934717164272
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 250336609480744458}
+  m_Layer: 0
+  m_Name: Clone Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &250336609480744458
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8535499934717164272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -1, z: -1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9134753055318895819}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &5313553478166846351
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1571867746400653831}
+    m_Modifications:
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6519520277848862402, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+      propertyPath: m_Name
+      value: Water Drift
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+--- !u!114 &6068656319257830302 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2127311425782675473, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+  m_PrefabInstance: {fileID: 5313553478166846351}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ff3a10e755704bf8a6a3e03a5800f5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &7992297112100988543 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2834980079015427568, guid: 386e1824b4e174351861defa5cda1bd5, type: 3}
+  m_PrefabInstance: {fileID: 5313553478166846351}
+  m_PrefabAsset: {fileID: 0}
