@@ -131,9 +131,11 @@
             ]
         },
         "scenes": [
+            "Assets/V02.unity"
+        ],
+        "disabledScenes": [
             "Assets/Scenes/SampleScene.unity"
         ],
-        "disabledScenes": [],
         "startupScene": 0,
         "packages": {
             "default": {
@@ -2361,10 +2363,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.MeshCollider",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.PolygonCollider2D",
                 "excluded": true
             },
@@ -4530,7 +4528,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemStopBehavior",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemSubEmitterProperties",
@@ -5342,7 +5340,7 @@
             },
             {
                 "name": "UnityEngine.TextAnchor",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.TextClipping",
@@ -6557,10 +6555,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.LayoutGroup",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.Shadow",
                 "excluded": true
             },
@@ -6577,10 +6571,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.Outline",
                 "excluded": true
             },
@@ -6594,10 +6584,6 @@
             },
             {
                 "name": "UnityEngine.UI.HorizontalLayoutGroup",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.UI.VerticalLayoutGroup",
                 "excluded": true
             },
             {
@@ -6826,7 +6812,7 @@
             },
             {
                 "name": "UnityEngine.UI.ILayoutSelfController",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.ILayoutGroup",
@@ -8109,10 +8095,6 @@
                 "excluded": false
             },
             {
-                "name": "SimpleOutline.Mode",
-                "excluded": false
-            },
-            {
                 "name": "DG.Tweening.Core.Debugger.Sequence",
                 "excluded": true
             },
@@ -8234,10 +8216,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.DoublePlugin",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.FloatPlugin",
                 "excluded": true
             },
             {
@@ -12114,7 +12092,7 @@
                     },
                     {
                         "name": "remove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -15110,7 +15088,7 @@
                     },
                     {
                         "name": "LayerToName",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetMask",
@@ -15142,7 +15120,7 @@
                     },
                     {
                         "name": "value#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "value#set",
@@ -15588,7 +15566,7 @@
                     },
                     {
                         "name": "sceneCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -15620,7 +15598,7 @@
                     },
                     {
                         "name": "GetSceneAt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ProcessAsync",
@@ -15762,7 +15740,7 @@
                     },
                     {
                         "name": "GetLayerNameFromValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "NameToID",
@@ -16788,7 +16766,7 @@
                     },
                     {
                         "name": "position#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "position#set",
@@ -16808,7 +16786,7 @@
                     },
                     {
                         "name": "localEulerAngles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localEulerAngles#set",
@@ -16816,7 +16794,7 @@
                     },
                     {
                         "name": "eulerAngles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "eulerAngles#set",
@@ -17250,11 +17228,11 @@
                     },
                     {
                         "name": "fieldOfView#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fieldOfView#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fov#get",
@@ -17850,7 +17828,7 @@
                     },
                     {
                         "name": "anchorMax#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "anchorMax#set",
@@ -17858,7 +17836,7 @@
                     },
                     {
                         "name": "anchorMin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "anchorMin#set",
@@ -17866,7 +17844,7 @@
                     },
                     {
                         "name": "offsetMin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "offsetMin#set",
@@ -17874,7 +17852,7 @@
                     },
                     {
                         "name": "offsetMax#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "offsetMax#set",
@@ -17890,7 +17868,7 @@
                     },
                     {
                         "name": "anchoredPosition#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "anchoredPosition#set",
@@ -17898,7 +17876,7 @@
                     },
                     {
                         "name": "sizeDelta#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sizeDelta#set",
@@ -17950,7 +17928,7 @@
                     },
                     {
                         "name": "OnDidApplyAnimationProperties",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -18880,7 +18858,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnCanvasChanged",
@@ -18950,7 +18928,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnTransformParentChanged",
@@ -19160,7 +19138,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ConfigureForEntity",
@@ -24064,7 +24042,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDestroy",
@@ -24385,72 +24363,6 @@
                     {
                         "name": "ShouldHitTriggers",
                         "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "MonoBehaviorWithInit",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "InitIfNeeded",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "SingletonMonoBehavior$1",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Instance#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CheckExists",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "OutlineMaterialsManager",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "inherits",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OutlineMaskMaterial#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OutlineFillMaterial#get",
-                        "excluded": false
                     }
                 ]
             },
@@ -25290,7 +25202,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetTexture",
@@ -27001,98 +26913,28 @@
                 ]
             },
             {
-                "className": "SimpleOutline",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OutlineMode#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OutlineMode#set",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OutlineWidth#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OutlineWidth#set",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OutlineColor#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OutlineColor#set",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Reload",
-                        "excluded": true
-                    },
-                    {
-                        "name": "UpdateMaterialProperties",
-                        "excluded": false
-                    },
-                    {
-                        "name": "LoadSmoothNormals",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SmoothNormals",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
                 "className": "UnityEngine.RectOffset",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
                         "name": "FromPaddings",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "vertical#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "horizontal#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27680,15 +27522,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -27700,7 +27542,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -28420,7 +28262,7 @@
                     },
                     {
                         "name": "RegisterCanvasElementForLayoutRebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RegisterCanvasElementForGraphicRebuild",
@@ -28428,7 +28270,7 @@
                     },
                     {
                         "name": "UnRegisterCanvasElementForRebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsRebuildingLayout",
@@ -28616,7 +28458,7 @@
                 "instanceMethods": [
                     {
                         "name": "uiScaleMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "uiScaleMode#set",
@@ -28624,7 +28466,7 @@
                     },
                     {
                         "name": "screenMatchMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "screenMatchMode#set",
@@ -28632,7 +28474,7 @@
                     },
                     {
                         "name": "referenceResolution#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "referenceResolution#set",
@@ -28648,7 +28490,7 @@
                     },
                     {
                         "name": "matchWidthOrHeight#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "matchWidthOrHeight#set",
@@ -28656,7 +28498,7 @@
                     },
                     {
                         "name": "referencePixelsPerUnit#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "referencePixelsPerUnit#set",
@@ -28702,11 +28544,11 @@
                     },
                     {
                         "name": "Allocate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "MarkLayoutRootForRebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "HasValidLayoutController",
@@ -28718,7 +28560,7 @@
                     },
                     {
                         "name": "LayoutComplete",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GraphicUpdateComplete",
@@ -28730,23 +28572,23 @@
                     },
                     {
                         "name": "Rebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformCalculateLayoutInputHorizontal",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformCalculateLayoutInputVertical",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformSetLayoutHorizontal",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformSetLayoutVertical",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -28838,7 +28680,7 @@
                     },
                     {
                         "name": "blockingObjects#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "blockingObjects#set",
@@ -30046,7 +29888,7 @@
                     },
                     {
                         "name": "UnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UnRegisterTextElementForRebuild",
@@ -30094,7 +29936,7 @@
                     },
                     {
                         "name": "InternalUnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -31156,7 +30998,7 @@
                     },
                     {
                         "name": "To$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$1",
@@ -31540,7 +31382,7 @@
                     },
                     {
                         "name": "DOFieldOfView",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DONearClipPlane",
@@ -32846,7 +32688,7 @@
                 "instanceMethods": [
                     {
                         "name": "name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#set",
@@ -33372,6 +33214,300 @@
                     },
                     {
                         "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.MeshCollider",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "center#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "center#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "convex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "convex#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.LayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "childAlignment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childAlignment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "padding#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "padding#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preferredWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "flexibleWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preferredHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "flexibleHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "layoutPriority#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rectChildren#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rectTransform#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "isRootLayoutGroup#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetChildAlongAxis",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChildAlongAxis$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetLayoutInputForAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetStartOffset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetAlignmentOnAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalMinSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalPreferredSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalFlexibleSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetProperty",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTransformChildrenChanged",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnRectTransformDimensionsChange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDidApplyAnimationProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetDirty",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DelayedSetDirty",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "spacing#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "spacing#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childForceExpandWidth#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "childForceExpandWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childForceExpandHeight#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "childForceExpandHeight#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlHeight#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalcAlongAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetChildrenAlongAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetChildSizes",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.VerticalLayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputVertical",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLayoutHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLayoutVertical",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.FloatPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
                         "excluded": false
                     }
                 ]
