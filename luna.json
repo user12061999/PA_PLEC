@@ -3620,7 +3620,7 @@
             },
             {
                 "name": "UnityEngine.AnimatorCullingMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.AnimatorRecorderMode",
@@ -4304,7 +4304,7 @@
             },
             {
                 "name": "UnityEngine.MotionVectorGenerationMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.NativeFallbackException",
@@ -8476,6 +8476,10 @@
             },
             {
                 "name": "DG.Tweening.Plugins.Core.ITPlugin$4",
+                "excluded": false
+            },
+            {
+                "name": "CrowdManager.CrowdState",
                 "excluded": false
             }
         ],
@@ -16814,7 +16818,7 @@
                     },
                     {
                         "name": "rotation#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "forward#get",
@@ -17626,7 +17630,7 @@
                     },
                     {
                         "name": "receiveShadows#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "shadowCastingMode#get",
@@ -17634,7 +17638,7 @@
                     },
                     {
                         "name": "shadowCastingMode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "motionVectorGenerationMode#get",
@@ -17642,7 +17646,7 @@
                     },
                     {
                         "name": "motionVectorGenerationMode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "probeAnchor#get",
@@ -23174,7 +23178,7 @@
                     },
                     {
                         "name": "speed#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "animatorController#get",
@@ -23258,7 +23262,7 @@
                     },
                     {
                         "name": "cullingMode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "feetPivotActive#get",
@@ -33508,6 +33512,74 @@
                     },
                     {
                         "name": "EvaluateAndApply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "CrowdManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "CollectNonSkinnedRenderers",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRendererState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CollectChildren",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PrepareAgents",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyAllAgentsImmediately",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EvaluateState",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyState",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetFocusTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CacheTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateFacing",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "CrowdManager.CrowdAgent",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
                         "excluded": false
                     }
                 ]
