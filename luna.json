@@ -243,10 +243,6 @@
                 "excluded": true
             },
             {
-                "name": "System.Type",
-                "excluded": true
-            },
-            {
                 "name": "System.Text.StringBuilder",
                 "excluded": true
             },
@@ -1735,10 +1731,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.Random",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.RangeAttribute",
                 "excluded": true
             },
@@ -1832,10 +1824,6 @@
             },
             {
                 "name": "UnityEngine.StaticBatchingUtility",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.SystemInfo",
                 "excluded": true
             },
             {
@@ -8479,8 +8467,12 @@
                 "excluded": false
             },
             {
-                "name": "CrowdManager.CrowdState",
+                "name": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.SpawnShape",
                 "excluded": false
+            },
+            {
+                "name": "SimpleOutline.Mode",
+                "excluded": true
             }
         ],
         "unusedMethods": [
@@ -14282,7 +14274,7 @@
                     },
                     {
                         "name": "Sample",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "InternalSample",
@@ -14306,7 +14298,7 @@
                     },
                     {
                         "name": "NextDouble",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "NextBytes",
@@ -15026,7 +15018,7 @@
                     },
                     {
                         "name": "DrawMesh$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DrawMesh$3",
@@ -15038,7 +15030,7 @@
                     },
                     {
                         "name": "DrawMesh",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DrawMeshNow$2",
@@ -16926,7 +16918,7 @@
                     },
                     {
                         "name": "TransformPoint$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint",
@@ -17666,7 +17658,7 @@
                     },
                     {
                         "name": "sharedMaterial#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sharedMaterial#set",
@@ -33517,15 +33509,461 @@
                 ]
             },
             {
-                "className": "CrowdManager",
+                "className": "MonoBehaviorWithInit",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "CollectNonSkinnedRenderers",
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitIfNeeded",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "SingletonMonoBehavior$1",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Instance#get",
                         "excluded": false
                     },
                     {
-                        "name": "SetRendererState",
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CheckExists",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "OutlineMaterialsManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "inherits",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OutlineMaskMaterial#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineFillMaterial#get",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.Type",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "$is",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getTypeCode",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Random",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "value#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "onUnitSphere#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "insideUnitSphere#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "state#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "state#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "insideUnitCircle#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpherePoint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Range$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Range",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitState",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.SystemInfo",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "batteryLevel#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "batteryStatus#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "operatingSystem#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "operatingSystemFamily#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "processorType#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "processorFrequency#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "processorCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "systemMemorySize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "deviceUniqueIdentifier#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "deviceName#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "deviceModel#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsAccelerometer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsGyroscope#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsLocationService#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsVibration#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsAudio#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "deviceType#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsMemorySize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceName#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceVendor#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceID#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceVendorID#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceType#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsUVStartsAtTop#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsDeviceVersion#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsShaderLevel#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsMultiThreaded#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "renderingThreadingMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "hasHiddenSurfaceRemovalOnGPU#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "hasDynamicUniformArrayIndexingInFragmentShaders#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsShadows#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsRawShadowDepthSampling#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsMotionVectors#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supports3DTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supports2DArrayTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supports3DRenderTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsCubemapArrayTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "copyTextureSupport#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsComputeShaders#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsGeometryShaders#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsTessellationShaders#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsInstancing#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "supportsHardwareQuadTopology#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supports32bitsIndexBuffer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsSparseTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportedRenderTargetCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsSeparatedRenderTargetsBlend#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportedRandomWriteTargetCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsMultisampledTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsMultisampleAutoResolve#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsTextureWrapMirrorOnce#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "usesReversedZBuffer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "npotSupport#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxTextureSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxCubemapSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsVertex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsFragment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsGeometry#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsDomain#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsHull#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeBufferInputsCompute#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeWorkGroupSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeWorkGroupSizeX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeWorkGroupSizeY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxComputeWorkGroupSizeZ#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsAsyncCompute#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsGraphicsFence#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsAsyncGPUReadback#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsRayTracing#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsSetConstantBuffer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minConstantBufferOffsetAlignment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "hasMipMaxLevel#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsMipStreaming#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "usesLoadStoreActions#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsRenderTextures#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsRenderToCubemap#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsImageEffects#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsStencil#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "graphicsPixelFillrate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsVertexPrograms#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "supportsGPUFence#get",
                         "excluded": true
                     },
                     {
@@ -33533,54 +33971,252 @@
                         "excluded": false
                     },
                     {
-                        "name": "Start",
+                        "name": "ctor",
                         "excluded": false
                     },
                     {
-                        "name": "LateUpdate",
-                        "excluded": false
+                        "name": "SupportsRenderTextureFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "CollectChildren",
-                        "excluded": false
+                        "name": "SupportsBlendingOnRenderTextureFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "PrepareAgents",
-                        "excluded": false
+                        "name": "SupportsRandomWriteOnRenderTextureFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "ApplyAllAgentsImmediately",
-                        "excluded": false
+                        "name": "SupportsTextureFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "EvaluateState",
-                        "excluded": false
+                        "name": "SupportsVertexAttributeFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "ApplyState",
-                        "excluded": false
+                        "name": "IsFormatSupported",
+                        "excluded": true
                     },
                     {
-                        "name": "TryGetFocusTarget",
-                        "excluded": false
+                        "name": "IsFormatSupported$1",
+                        "excluded": true
                     },
                     {
-                        "name": "CacheTarget",
-                        "excluded": false
+                        "name": "GetCompatibleFormat",
+                        "excluded": true
                     },
                     {
-                        "name": "UpdateFacing",
-                        "excluded": false
+                        "name": "GetCompatibleFormat$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGraphicsFormat",
+                        "excluded": true
                     }
                 ]
             },
             {
-                "className": "CrowdManager.CrowdAgent",
+                "className": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
                         "name": "init",
                         "excluded": false
+                    },
+                    {
+                        "name": "SupportsDrawMeshInstanced",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DestroyTemp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Build",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResolveVisualSource",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CreateInstances",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CreateBatches",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateMatrices",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Draw",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DrawInstanced",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DrawIndividually",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryExtractMeshFromSkinnedRenderer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetLocalSpawnPosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetCirclePosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetRectanglePosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGridPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PreparePrefabPose",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.InstanceData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "SimpleOutline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OutlineMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineColor#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OutlineColor#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reload",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMaterialProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadSmoothNormals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SmoothNormals",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.EnemyCrowdRenderPreset",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SourcePrefab#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Material#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetData",
+                        "excluded": true
                     }
                 ]
             }
