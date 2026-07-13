@@ -158,9 +158,23 @@ namespace EnemyPerformanceTools.Editor
         private static void ApplyPresetToRenderer(EnemyGpuInstancedCrowdRenderer renderer, EnemyCrowdRenderPreset preset)
         {
             SerializedObject serializedObject = new SerializedObject(renderer);
-            serializedObject.FindProperty("renderPreset").objectReferenceValue = preset;
-            serializedObject.FindProperty("mesh").objectReferenceValue = preset.Mesh;
-            serializedObject.FindProperty("material").objectReferenceValue = preset.Material;
+            SerializedProperty visualSourcesProperty = serializedObject.FindProperty("visualSources");
+            int newIndex = visualSourcesProperty.arraySize;
+            visualSourcesProperty.InsertArrayElementAtIndex(newIndex);
+
+            SerializedProperty visualSourceProperty = visualSourcesProperty.GetArrayElementAtIndex(newIndex);
+            visualSourceProperty.FindPropertyRelative("renderPreset").objectReferenceValue = preset;
+            visualSourceProperty.FindPropertyRelative("visualPrefab").objectReferenceValue = preset.SourcePrefab;
+            visualSourceProperty.FindPropertyRelative("mesh").objectReferenceValue = preset.Mesh;
+            visualSourceProperty.FindPropertyRelative("material").objectReferenceValue = preset.Material;
+
+            if (newIndex == 0)
+            {
+                serializedObject.FindProperty("renderPreset").objectReferenceValue = preset;
+                serializedObject.FindProperty("mesh").objectReferenceValue = preset.Mesh;
+                serializedObject.FindProperty("material").objectReferenceValue = preset.Material;
+            }
+
             serializedObject.ApplyModifiedProperties();
             EditorUtility.SetDirty(renderer);
         }

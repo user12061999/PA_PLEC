@@ -10501,16 +10501,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7b065a2e5eb88542905eb54b85e1ca8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  visualSources:
+  - renderPreset: {fileID: 11400000, guid: 4305edd50579ee0458b931cb48bbe21b, type: 2}
+    visualPrefab: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 1e899a11e7a49874e9e3d8eac5f00dd3, type: 2}
+    material: {fileID: 2100000, guid: 8db3d70236a97e2459e10c1774ef0f78, type: 2}
+    bakedSkinnedMesh: {fileID: 4300000, guid: 1e899a11e7a49874e9e3d8eac5f00dd3, type: 2}
+  - renderPreset: {fileID: 11400000, guid: 92b1f5d37bc9f7e429c6d55cdb95fb76, type: 2}
+    visualPrefab: {fileID: 0}
+    mesh: {fileID: 4300000, guid: 0f01c8e390437ff448c4b0088af58ec1, type: 2}
+    material: {fileID: 2100000, guid: 2c5b64ff5d43ae040b33a9bd365a3dde, type: 2}
+    bakedSkinnedMesh: {fileID: 4300000, guid: 0f01c8e390437ff448c4b0088af58ec1, type: 2}
+  visualDistribution: 0
   renderPreset: {fileID: 11400000, guid: 4305edd50579ee0458b931cb48bbe21b, type: 2}
   visualPrefab: {fileID: 9178458618972869014, guid: 582bfc588e38e4d8a8c95296992d584a, type: 3}
   mesh: {fileID: 4300000, guid: 1e899a11e7a49874e9e3d8eac5f00dd3, type: 2}
   material: {fileID: 2100000, guid: 8db3d70236a97e2459e10c1774ef0f78, type: 2}
   bakedSkinnedMesh: {fileID: 4300000, guid: 1e899a11e7a49874e9e3d8eac5f00dd3, type: 2}
   instanceCount: 200
-  spawnShape: 0
+  spawnShape: 1
   circleRadius: 8
-  rectangleSize: {x: 12, y: 8}
-  gridSpacing: 1.5
+  rectangleSize: {x: 15, y: 15}
+  gridSpacing: 3
   randomScale: {x: 1, y: 1}
   randomRotationY: 1
   rotateInPlace: 0
@@ -10518,6 +10530,9 @@ MonoBehaviour:
   bobMotion: 0
   bobHeight: 0.08
   bobSpeed: 2
+  faceTarget: {fileID: 1346143275}
+  faceTargetTag: Player
+  faceYawOffset: 0
   shadowCastingMode: 0
   receiveShadows: 0
   layer: 0
@@ -10678,7 +10693,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -10771,6 +10786,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1158895272}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &857452165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 857452166}
+  m_Layer: 0
+  m_Name: Weapon 2-0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &857452166
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 857452165}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &953575919
@@ -11912,6 +11958,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1315642452}
   m_CullTransparentMesh: 1
+--- !u!4 &1346143275 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2525257006829669616, guid: 64a1458f625e046ffa7cd34424509f9d, type: 3}
+  m_PrefabInstance: {fileID: 1603628997}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1496165691 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6053637189706299996, guid: 0fc10c60225ac4eaebdf1766db53c4ed, type: 3}
@@ -22593,3 +22644,4 @@ SceneRoots:
   - {fileID: 1205281578}
   - {fileID: 1999599097}
   - {fileID: 1828670974}
+  - {fileID: 857452166}

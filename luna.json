@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "cffcf4e3d79d0a041ac1148d82d66d34",
     "applicationID": 32681,
-    "creativeName": "V01",
+    "creativeName": "V03",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -8473,6 +8473,18 @@
             {
                 "name": "SimpleOutline.Mode",
                 "excluded": true
+            },
+            {
+                "name": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.InstanceBatch",
+                "excluded": false
+            },
+            {
+                "name": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.RuntimeVisual",
+                "excluded": false
+            },
+            {
+                "name": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.VisualDistribution",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -8972,11 +8984,11 @@
                     },
                     {
                         "name": "trunc",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "div",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "mod",
@@ -9012,7 +9024,7 @@
                     },
                     {
                         "name": "clip32",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "clipu32",
@@ -14286,7 +14298,7 @@
                     },
                     {
                         "name": "Next$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Next$1",
@@ -33630,7 +33642,7 @@
                     },
                     {
                         "name": "Range",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "InitState",
@@ -34086,7 +34098,7 @@
                     },
                     {
                         "name": "GetRectanglePosition",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetGridPosition",
@@ -34094,6 +34106,50 @@
                     },
                     {
                         "name": "PreparePrefabPose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResolveVisualSources",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResolveLegacyVisualSource",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CreateRuntimeVisual",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResolveFromPrefab",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetVisualIndex",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CountInstancesForVisual",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CreateMatrix",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetWorldRotation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResolveFaceTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DestroyRuntimeMaterials",
                         "excluded": false
                     }
                 ]
@@ -34217,6 +34273,56 @@
                     {
                         "name": "SetData",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.CrowdVisualSource",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "RenderPreset#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RenderPreset#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "VisualPrefab#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "VisualPrefab#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mesh#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Mesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Material#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Material#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BakedSkinnedMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BakedSkinnedMesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HasAnySource#get",
+                        "excluded": false
                     }
                 ]
             }
