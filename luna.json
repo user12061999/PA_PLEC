@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "cffcf4e3d79d0a041ac1148d82d66d34",
     "applicationID": 32681,
-    "creativeName": "V03",
+    "creativeName": "V04",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -127,11 +127,13 @@
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
-                "Assets/TextMesh Pro/Resources/TMP Settings.asset"
+                "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+                "Assets/PolygonBossZombies/Shaders/POLYGON_ZombieBoss.shader",
+                "Assets/PolygonZombies/Shaders/POLYGON_Zombies.shader"
             ]
         },
         "scenes": [
-            "Assets/V02.unity"
+            "Assets/V04.unity"
         ],
         "disabledScenes": [
             "Assets/Scenes/SampleScene.unity"
@@ -1739,10 +1741,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.RaycastHit",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.RaycastHit2D",
                 "excluded": true
             },
@@ -2148,10 +2146,6 @@
             },
             {
                 "name": "UnityEngine.ContactPoint",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.MaterialPropertyBlock",
                 "excluded": true
             },
             {
@@ -4736,7 +4730,7 @@
             },
             {
                 "name": "UnityEngine.QueryTriggerInteraction",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.QueueMode",
@@ -15104,7 +15098,7 @@
                     },
                     {
                         "name": "op_Implicit",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "op_Implicit$1",
@@ -16778,7 +16772,7 @@
                     },
                     {
                         "name": "position#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localScale#get",
@@ -16810,11 +16804,11 @@
                     },
                     {
                         "name": "localRotation#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localRotation#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "rotation#get",
@@ -16922,11 +16916,11 @@
                     },
                     {
                         "name": "IsChildOf",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "InverseTransformPoint",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint$1",
@@ -17324,7 +17318,7 @@
                     },
                     {
                         "name": "orthographic#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "orthographic#set",
@@ -17448,7 +17442,7 @@
                     },
                     {
                         "name": "ScreenToWorldPoint",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ResetWorldToCameraMatrix",
@@ -17460,7 +17454,7 @@
                     },
                     {
                         "name": "ScreenPointToRay",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "WorldToViewportPoint",
@@ -21738,7 +21732,7 @@
                     },
                     {
                         "name": "GetState",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -22460,7 +22454,7 @@
                     },
                     {
                         "name": "GetState$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetMotion",
@@ -23470,7 +23464,7 @@
                     },
                     {
                         "name": "GetCurrentAnimatorStateInfo",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetLayerWeight",
@@ -23502,7 +23496,7 @@
                     },
                     {
                         "name": "Update",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnable",
@@ -23538,7 +23532,7 @@
                     },
                     {
                         "name": "Play$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Play",
@@ -24118,7 +24112,7 @@
                 "instanceMethods": [
                     {
                         "name": "World#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "gravity#get",
@@ -24182,11 +24176,11 @@
                     },
                     {
                         "name": "RaycastAll$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RaycastAll$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RaycastNonAlloc$2",
@@ -24366,11 +24360,11 @@
                     },
                     {
                         "name": "CapRaycastDistance",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShouldHitTriggers",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -25108,7 +25102,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClosestPoint",
@@ -25814,7 +25808,7 @@
                 "instanceMethods": [
                     {
                         "name": "size#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "size#set",
@@ -25822,7 +25816,7 @@
                     },
                     {
                         "name": "center#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "center#set",
@@ -25830,7 +25824,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -32942,7 +32936,7 @@
                     },
                     {
                         "name": "$ctor2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -33024,7 +33018,7 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -34151,6 +34145,62 @@
                     {
                         "name": "DestroyRuntimeMaterials",
                         "excluded": false
+                    },
+                    {
+                        "name": "GetBoxColliderFootprintArea",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetBoxColliderSpawnPosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SelectSpawnBoxCollider",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SegmentSegmentSqrDistance",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryKillNearest",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetNearestHit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryKillNearestAlongSegment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "KillInstance",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryRaycastInstance",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetRandomWorldPositionInBoxCollider",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnAnimatedEnemies",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAnimatedEnemyFacing",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RandomizeAnimatedEnemyAnimators",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearSpawnedAnimatedEnemies",
+                        "excluded": false
                     }
                 ]
             },
@@ -34322,6 +34372,518 @@
                     },
                     {
                         "name": "HasAnySource#get",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.PlayerMouseAimShooter",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResolveReferences",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AimAtMouse",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryFire",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetMouseAimPoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetShootDirection",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetObstacleHit",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsOwnCollider",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpawnWallImpact",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryRandomAutoFire",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetAimOriginPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetStableAimDirection",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsAdditionalTargetCollider",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryKillNearestTarget",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetNearestCrowdHit",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetNearestAdditionalColliderHit",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.RaycastHit",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "transform#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.CrowdBulletProjectile",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetObstacleHit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnWallImpact",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DeactivateProjectile",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsAdditionalTargetCollider",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryHitTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetNearestCrowdHit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGetNearestAdditionalColliderHit",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.CrowdHit",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "EpicToonFX.ETFXPitchRandomizer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.MaterialPropertyBlock",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "isEmpty#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter$4",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter$5",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetParameter$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFloat$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFloat",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFloat$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFloat",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetInt$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetInt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetInt$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetInt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMatrix$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMatrix",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMatrix$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMatrix",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetTexture$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetTexture$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetVector$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetVector",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetVector$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetVector",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFloatArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFloatArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFloatArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFloatArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMatrixArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMatrixArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMatrixArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMatrixArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetVectorArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetVectorArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetVectorArray$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetVectorArray",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetBuffer$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetBuffer",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetConstantBuffer$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetConstantBuffer",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyProbeOcclusionArrayFrom$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyProbeOcclusionArrayFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyProbeOcclusionArrayFrom$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyProbeOcclusionArrayFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopySHCoefficientArraysFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopySHCoefficientArraysFrom$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopySHCoefficientArraysFrom$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopySHCoefficientArraysFrom$1",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.AutoDisableAfterSeconds",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AttachOrRestart",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Restart",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EnemyPerformanceTools.EnemyGpuInstancedCrowdRenderer.AnimatedSpawnArea",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "EnemyPrefab#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnBoxCollider#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Count#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnOnBoxColliderBottom#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasAnyEnemyPrefab#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetEnemyPrefab",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CountValidEnemyPrefabs",
                         "excluded": false
                     }
                 ]
